@@ -1,0 +1,20 @@
+{
+  "validUser": {
+    "username": "standard_user",
+    "password": "secret_sauce"
+  },
+  "invalidUser": {
+    "username": "locked_out_user",
+    "password": "secret_sauce"
+  },
+  "checkout": {
+    "first": "Aishwarya",
+    "last": "Ambre",
+    "zip": "400001"
+  },
+  "items": [
+    "Sauce Labs Backpack",
+    "Sauce Labs Bike Light",
+    "Sauce Labs Bolt T-Shirt"
+  ]
+}
